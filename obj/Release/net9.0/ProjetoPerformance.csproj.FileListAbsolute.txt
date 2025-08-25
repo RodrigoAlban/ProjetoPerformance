@@ -1,0 +1,14 @@
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\bin\Release\net9.0\ProjetoPerformance.exe
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\bin\Release\net9.0\ProjetoPerformance.deps.json
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\bin\Release\net9.0\ProjetoPerformance.runtimeconfig.json
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\bin\Release\net9.0\ProjetoPerformance.dll
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\bin\Release\net9.0\ProjetoPerformance.pdb
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ProjetoPerformance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ProjetoPerformance.AssemblyInfoInputs.cache
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ProjetoPerformance.AssemblyInfo.cs
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ProjetoPerformance.csproj.CoreCompileInputs.cache
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ProjetoPerformance.dll
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\refint\ProjetoPerformance.dll
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ProjetoPerformance.pdb
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ProjetoPerformance.genruntimeconfig.cache
+C:\Users\rodri\OneDrive\Documentos\development\ProjetoPerformance\obj\Release\net9.0\ref\ProjetoPerformance.dll

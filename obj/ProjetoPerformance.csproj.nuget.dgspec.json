@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\ProjetoPerformance\\ProjetoPerformance.csproj": {}
+    "/home/rodrigo/Documents/UTFPR/OrientacaoObjetos/PerfomanceCSharp/ProjetoPerformance/ProjetoPerformance.csproj": {}
   },
   "projects": {
-    "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\ProjetoPerformance\\ProjetoPerformance.csproj": {
+    "/home/rodrigo/Documents/UTFPR/OrientacaoObjetos/PerfomanceCSharp/ProjetoPerformance/ProjetoPerformance.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\ProjetoPerformance\\ProjetoPerformance.csproj",
+        "projectUniqueName": "/home/rodrigo/Documents/UTFPR/OrientacaoObjetos/PerfomanceCSharp/ProjetoPerformance/ProjetoPerformance.csproj",
         "projectName": "ProjetoPerformance",
-        "projectPath": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\ProjetoPerformance\\ProjetoPerformance.csproj",
-        "packagesPath": "C:\\Users\\rodri\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\ProjetoPerformance\\obj\\",
+        "projectPath": "/home/rodrigo/Documents/UTFPR/OrientacaoObjetos/PerfomanceCSharp/ProjetoPerformance/ProjetoPerformance.csproj",
+        "packagesPath": "/home/rodrigo/.nuget/packages/",
+        "outputPath": "/home/rodrigo/Documents/UTFPR/OrientacaoObjetos/PerfomanceCSharp/ProjetoPerformance/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\rodri\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/rodrigo/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -38,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net9.0": {
@@ -54,12 +54,18 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.8, 9.0.8]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.109/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

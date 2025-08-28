@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "KIC1vQKiT8c=",
+  "dgSpecHash": "9tcFuOgdXUw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\rodri\\OneDrive\\Documentos\\development\\ProjetoPerformance\\ProjetoPerformance.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/home/rodrigo/Documents/UTFPR/OrientacaoObjetos/PerfomanceCSharp/ProjetoPerformance/ProjetoPerformance.csproj",
+  "expectedPackageFiles": [
+    "/home/rodrigo/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.8/microsoft.aspnetcore.app.ref.9.0.8.nupkg.sha512"
+  ],
   "logs": []
 }

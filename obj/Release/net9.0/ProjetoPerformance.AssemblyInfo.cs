@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjetoPerformance")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef9f30503410d64abdf6cbd5dd22cbeb71524c78")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjetoPerformance")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjetoPerformance")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
